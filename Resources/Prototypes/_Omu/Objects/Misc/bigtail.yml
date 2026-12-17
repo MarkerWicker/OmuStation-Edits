@@ -1,0 +1,16 @@
+- type: entity
+  id: BigtailChunk
+  name: Tail Chunk
+  components:
+  - type: Sprite
+    sprite: _Omu/Objects/Misc/bigtail.rsi
+    state: tailchunk
+  - type: Physics
+
+#- type: entity
+#  id: BigtailEnd
+#  name: Tail End
+#  components:
+#  - type: Sprite
+#    sprite: _Omu/Objects/Misc/bigtail.rsi
+#    state: tailend
